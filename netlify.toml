@@ -9,7 +9,13 @@
 
 [build.environment]
   NODE_VERSION = "22"
-  CMS_MODE = "live"
+  # This Netlify address is the read-only preview deployment. The live CMS
+  # resolves tenants by their verified custom domain and needs Supabase
+  # credentials, which are intentionally not baked into the preview site.
+  CMS_MODE = "preview"
+  CMS_ALLOW_PREVIEW_DEPLOY = "true"
+  CMS_PREVIEW_HOST = "cmssystem-h200.netlify.app"
+  CMS_PREVIEW_THEME = "zhongchen"
 
 [[headers]]
   for = "/__forms.html"
