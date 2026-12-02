@@ -2,7 +2,9 @@
   "name": "zhongchen-multitenant-cms",
   "private": true,
   "type": "module",
-  "workspaces": ["apps/*"],
+  "workspaces": [
+    "apps/*"
+  ],
   "scripts": {
     "dev": "npm run templates:build && next dev apps/storefront --port 3100",
     "dev:platform": "next dev apps/platform --port 3200",
@@ -35,13 +37,13 @@
     "@netlify/blobs": "^10.7.13",
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.117.1",
-    "@tiptap/react": "^3.0.0",
-    "@tiptap/starter-kit": "^3.0.0",
     "@tiptap/core": "3.31.3",
     "@tiptap/extension-image": "3.31.3",
     "@tiptap/extension-table": "3.31.3",
     "@tiptap/extension-text-align": "3.31.3",
     "@tiptap/extension-text-style": "3.31.3",
+    "@tiptap/react": "^3.0.0",
+    "@tiptap/starter-kit": "^3.0.0",
     "drizzle-orm": "0.45.3",
     "element-plus": "2.14.6",
     "next": "16.3.6",
@@ -54,6 +56,7 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.16.10",
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
@@ -62,5 +65,7 @@
     "tsx": "^4.20.0",
     "typescript": "^5.9.0"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }
