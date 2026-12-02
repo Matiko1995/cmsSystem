@@ -1,0 +1,31 @@
+# Nuxt dev/build outputs
+.output
+.netlify
+.data
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/backups/
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.loopx/
+.codex/goals/
+
+# Local env files
+.env
+.env.*
+!.env.example

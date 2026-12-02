@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none">
+  <defs><linearGradient id="belt" x1="178" y1="320" x2="633" y2="443" gradientUnits="userSpaceOnUse"><stop stop-color="#9ca58d"/><stop offset="1" stop-color="#75836b"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter></defs>
+  <ellipse cx="402" cy="530" rx="270" ry="45" fill="#556b45" opacity=".17" filter="url(#shadow)"/>
+  <path d="m196 365 23 13v142l-23-12Zm144 78 23 13v142l-23-12Zm263-217 23 13v142l-23-12Z" fill="#75856e"/>
+  <path d="m219 378 10-6v142l-10 6Zm144 78 10-6v142l-10 6Zm263-217 10-6v142l-10 6Z" fill="#a9b398"/>
+  <path d="m115 323 375-208 210 111-375 211Z" fill="url(#belt)"/><path d="m115 323 210 114v51L115 374Z" fill="#586b4c"/><path d="m325 437 375-211v51L325 488Z" fill="#819271"/>
+  <path d="m144 325 345-191 180 95-345 194Z" fill="#bac4a7"/>
+  <g stroke="#829574" stroke-width="10"><path d="m177 319 174 92m-144-109 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93m-144-110 174 93"/></g>
+  <path d="m125 304 361-200 17 8-361 201Z" fill="#afc593"/><path d="m125 304 17 9v31l-17-9Z" fill="#67824f"/><path d="m142 313 361-201v30L142 344Z" fill="#789660"/>
+  <path d="m315 407 361-201 17 8-361 201Z" fill="#b9d19a"/><path d="m315 407 17 8v31l-17-9Z" fill="#67824f"/><path d="m332 415 361-201v31L332 446Z" fill="#91ad71"/>
+  <path d="m323 249 63-35 71 39-63 35Z" fill="#f4f2df"/><path d="m323 249 71 39v62l-71-39Z" fill="#c9d0b5"/><path d="m394 288 63-35v62l-63 35Z" fill="#e0e4ce"/>
+  <path d="m461 172 46-26 56 30-46 26Z" fill="#eeeede"/><path d="m461 172 56 30v44l-56-30Z" fill="#bfc9aa"/><path d="m517 202 46-26v44l-46 26Z" fill="#d7dfc3"/>
+  <path d="M583 496h73v-57M114 180v-33h91" stroke="#789169" stroke-opacity=".5"/>
+  <text x="99" y="570" font-size="10" font-family="sans-serif" letter-spacing="2" fill="#677955">APPLICATION / CONVEYING</text>
+</svg>

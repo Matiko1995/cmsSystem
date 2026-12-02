@@ -1,0 +1,10 @@
+{
+  "titleSeparator": " | ",
+  "defaultRobots": "index,follow",
+  "previewRobots": "noindex,nofollow",
+  "pages": {
+    "home": "WebPage", "productList": "CollectionPage", "productDetail": "Product",
+    "newsList": "CollectionPage", "newsDetail": "Article", "solutionList": "CollectionPage",
+    "solutionDetail": "WebPage", "contact": "ContactPage", "pageDetail": "AboutPage", "notFound": "WebPage"
+  }
+}

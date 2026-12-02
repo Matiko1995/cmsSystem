@@ -1,0 +1,4 @@
+@font-face { font-family: 'Space Grotesk'; src: url('/template-assets/fonts/space-grotesk-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('/template-assets/fonts/space-grotesk-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Space Grotesk'; src: url('/template-assets/fonts/space-grotesk-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+:root { --brand: #173f35; --accent: #d9e7b1; --paper: #f7f7f2; --surface: #eeeee6; --ink: #202e28; --muted: #646c63; --line: #d8dcd2; --white: #fff; --error: #982b28; --font: 'Space Grotesk', 'PingFang SC', 'Microsoft YaHei', sans-serif; }

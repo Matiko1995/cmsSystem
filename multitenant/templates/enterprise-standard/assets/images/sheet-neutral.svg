@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none">
+  <defs><linearGradient id="white" x1="155" y1="160" x2="579" y2="487" gradientUnits="userSpaceOnUse"><stop stop-color="#fffdf0"/><stop offset="1" stop-color="#dedfcb"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="17"/></filter></defs>
+  <ellipse cx="415" cy="516" rx="234" ry="49" fill="#6a7357" opacity=".2" filter="url(#shadow)"/>
+  <path d="m138 368 349-164 190 100-349 169Z" fill="#8d9b7e"/><path d="m138 368 190 105v39L138 411Z" fill="#69795c"/><path d="m328 473 349-169v39L328 512Z" fill="#7d8c6a"/>
+  <path d="m162 299 348-164 190 100-349 169Z" fill="url(#white)"/><path d="m162 299 189 105v35L162 336Z" fill="#c6cbb5"/><path d="m351 404 349-169v35L351 439Z" fill="#d8ddc7"/>
+  <path d="m133 234 349-164 190 100-349 169Z" fill="#faf8e9"/><path d="m133 234 190 105v34L133 270Z" fill="#d4d9c2"/><path d="m323 339 349-169v34L323 373Z" fill="#e7e9d4"/>
+  <path d="m133 234 190 105 349-169" stroke="#fffef2"/>
+  <path d="m110 469 205 111 401-194m-401 189v11m-205-122v11" stroke="#879578" stroke-opacity=".6"/>
+  <text x="132" y="616" font-size="10" font-family="sans-serif" letter-spacing="2" fill="#687955">SHEET / 04</text>
+</svg>

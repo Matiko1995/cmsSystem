@@ -1,0 +1,18 @@
+{
+  "localePrefix": "always",
+  "runtime": "cms-tree",
+  "routes": [
+    { "path": "/", "page": "home" },
+    { "path": "/products", "page": "productList", "model": "products" },
+    { "path": "/products/:slug", "page": "productDetail", "model": "products" },
+    { "path": "/articles", "page": "newsList", "model": "articles" },
+    { "path": "/articles/:slug", "page": "newsDetail", "model": "articles" },
+    { "path": "/applications", "page": "homeBlock", "block": "applications" },
+    { "path": "/capability", "page": "homeBlock", "block": "capability" },
+    { "path": "/material", "page": "homeBlock", "block": "material" },
+    { "path": "/process", "page": "homeBlock", "block": "process" },
+    { "path": "/quote", "page": "homeBlock", "block": "quote" },
+    { "path": "/contact", "page": "contact" },
+    { "path": "/:slug", "page": "pageDetail", "model": "pages" }
+  ]
+}

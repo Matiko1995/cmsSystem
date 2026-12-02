@@ -1,0 +1,14 @@
+{
+  "localePrefix": "always",
+  "routes": [
+    { "path": "/", "page": "home" },
+    { "path": "/products", "page": "productList", "model": "products" },
+    { "path": "/products/:slug", "page": "productDetail", "model": "products" },
+    { "path": "/news", "page": "newsList", "model": "articles" },
+    { "path": "/news/:slug", "page": "newsDetail", "model": "articles" },
+    { "path": "/solution", "page": "solutionList", "model": "solutions" },
+    { "path": "/solution/:slug", "page": "solutionDetail", "model": "solutions" },
+    { "path": "/contact", "page": "contact" },
+    { "path": "/page/:slug", "page": "pageDetail", "model": "pages" }
+  ]
+}

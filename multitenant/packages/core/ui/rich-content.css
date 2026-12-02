@@ -1,0 +1,5 @@
+.zc-prose img,.ch-prose img{max-width:100%;height:auto;display:block;margin:24px auto}
+.zc-prose table,.ch-prose table{border-collapse:collapse;width:100%;table-layout:fixed;margin:24px 0;overflow-wrap:anywhere}
+.zc-prose td,.zc-prose th,.ch-prose td,.ch-prose th{border:1px solid #d8e0e5;padding:10px 14px;vertical-align:top}
+.zc-prose th,.ch-prose th{background:#f4f7f9;text-align:left}
+.zc-prose td p,.zc-prose th p,.ch-prose td p,.ch-prose th p{margin:0}

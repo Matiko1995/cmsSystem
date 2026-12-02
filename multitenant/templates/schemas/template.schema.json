@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "rendererContract": {
+      "type": "number",
+      "const": 1
+    },
+    "locales": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "en",
+          "zh"
+        ]
+      }
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "products",
+          "articles",
+          "solutions",
+          "pages"
+        ]
+      }
+    },
+    "entries": {
+      "type": "object",
+      "properties": {
+        "home": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "productList": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "productDetail": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "newsList": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "newsDetail": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "solutionList": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "solutionDetail": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "contact": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "pageDetail": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        },
+        "notFound": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9/-]*\\.html$"
+        }
+      },
+      "required": [
+        "home",
+        "productList",
+        "productDetail",
+        "newsList",
+        "newsDetail",
+        "solutionList",
+        "solutionDetail",
+        "contact",
+        "pageDetail",
+        "notFound"
+      ],
+      "additionalProperties": false
+    },
+    "routes": {
+      "type": "string",
+      "const": "routes.json"
+    },
+    "seo": {
+      "type": "string",
+      "const": "seo.json"
+    },
+    "settingsSchema": {
+      "type": "string",
+      "const": "settings.schema.json"
+    },
+    "defaults": {
+      "type": "string",
+      "const": "defaults.json"
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "navigation",
+          "language-switch",
+          "breadcrumbs",
+          "home-products",
+          "home-news",
+          "home-solutions",
+          "filters",
+          "listing",
+          "pagination",
+          "specifications",
+          "variants",
+          "content-sections",
+          "article-meta",
+          "related-products",
+          "related-news",
+          "related-solutions",
+          "adjacent-links",
+          "inquiry-form",
+          "faq"
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "version",
+    "rendererContract",
+    "locales",
+    "models",
+    "entries",
+    "routes",
+    "seo",
+    "settingsSchema",
+    "defaults",
+    "components"
+  ],
+  "additionalProperties": false
+}

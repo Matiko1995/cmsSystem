@@ -1,0 +1,15 @@
+{
+  "id": "enterprise-standard",
+  "name": "FIELDWORK · 标准企业外贸站",
+  "version": "1.0.0",
+  "rendererContract": 1,
+  "locales": ["en", "zh"],
+  "models": ["products", "articles", "solutions", "pages"],
+  "entries": {
+    "home": "index.html", "productList": "products/list.html", "productDetail": "products/context.html",
+    "newsList": "news/list.html", "newsDetail": "news/context.html", "solutionList": "solution/list.html",
+    "solutionDetail": "solution/context.html", "contact": "contact/index.html", "pageDetail": "page/context.html", "notFound": "404.html"
+  },
+  "routes": "routes.json", "seo": "seo.json", "settingsSchema": "settings.schema.json", "defaults": "defaults.json",
+  "components": ["navigation", "language-switch", "breadcrumbs", "home-products", "home-news", "home-solutions", "filters", "listing", "pagination", "specifications", "variants", "content-sections", "article-meta", "related-products", "related-news", "related-solutions", "adjacent-links", "inquiry-form", "faq"]
+}

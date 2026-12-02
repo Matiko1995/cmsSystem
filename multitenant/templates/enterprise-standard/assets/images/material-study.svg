@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none">
+  <defs><linearGradient id="top" x1="210" y1="185" x2="634" y2="452" gradientUnits="userSpaceOnUse"><stop stop-color="#9cae7d"/><stop offset="1" stop-color="#748e59"/></linearGradient><linearGradient id="white" x1="235" y1="302" x2="589" y2="499" gradientUnits="userSpaceOnUse"><stop stop-color="#f5f2df"/><stop offset="1" stop-color="#dfe2c8"/></linearGradient><linearGradient id="dark" x1="180" y1="340" x2="577" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#53684b"/><stop offset="1" stop-color="#273f32"/></linearGradient><filter id="shadow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="17"/></filter><pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .5 -1 .5 350 360)"><path d="M55 0H0V55" stroke="#7b9065" stroke-opacity=".14"/></pattern></defs>
+  <path d="M49 417 392 240 757 428 412 612Z" fill="url(#grid)"/>
+  <ellipse cx="399" cy="492" rx="220" ry="63" fill="#46543b" opacity=".18" filter="url(#shadow)"/>
+  <path d="m166 384 327-169 165 87-327 169Z" fill="url(#dark)"/><path d="m166 384 165 87v47l-165-87Z" fill="#253e31"/><path d="m331 471 327-169v47L331 518Z" fill="#3d5540"/>
+  <path d="m145 319 327-168 165 86-327 169Z" fill="url(#white)"/><path d="m145 319 165 87v43l-165-86Z" fill="#c5ceb0"/><path d="m310 406 327-169v44L310 449Z" fill="#d5dcc2"/>
+  <path d="m178 246 326-169 166 86-327 169Z" fill="url(#top)"/><path d="m178 246 165 86v47l-165-86Z" fill="#536f46"/><path d="m343 332 327-169v47L343 379Z" fill="#6b8453"/>
+  <path d="m178 246 165 86 327-169M343 332v47" stroke="#b2c493" stroke-opacity=".65"/>
+  <path d="m227 245 254-131M250 258l254-131" stroke="#bdd0a5" stroke-opacity=".28"/>
+  <path d="m504 77 166 86" stroke="#d2dec0" stroke-opacity=".55"/>
+  <path d="m610 458 67-35 57 30-67 35Z" fill="#e1e4cf"/><path d="m610 458 57 30v62l-57-29Z" fill="#aeba98"/><path d="m667 488 67-35v62l-67 35Z" fill="#c4cfaf"/>
+  <ellipse cx="231" cy="543" rx="68" ry="34" fill="#52634b" opacity=".16"/>
+  <path d="M162 481v36c0 19 30 34 67 34s67-15 67-34v-36Z" fill="#657f55"/>
+  <ellipse cx="229" cy="481" rx="67" ry="34" fill="#a3b487"/>
+  <ellipse cx="229" cy="481" rx="32" ry="16" fill="#445d3d"/>
+  <path d="M197 481c0 9 14 16 32 16s32-7 32-16v15c-18 8-46 8-64 0Z" fill="#799466"/>
+  <path d="m98 323-32 17v92m0-13 63 32m569-154 30-16v116m0-98-31 16" stroke="#657e57" stroke-opacity=".45" stroke-width="1"/>
+  <circle cx="98" cy="323" r="3" fill="#6e885b"/><circle cx="698" cy="297" r="3" fill="#6e885b"/>
+  <path d="m356 586 134-70m-138 64 8 12m126-82 8 12" stroke="#81916e" stroke-opacity=".6"/>
+  <text x="79" y="468" fill="#607453" font-size="11" font-family="sans-serif" letter-spacing="2">FORM / 01</text>
+  <text x="566" y="586" fill="#607453" font-size="10" font-family="sans-serif" letter-spacing="2">MATERIAL STUDY</text>
+</svg>

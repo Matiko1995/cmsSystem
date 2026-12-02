@@ -1,0 +1,9 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env*
+!.env.example
+.netlify/
+templates/.generated/
+apps/template-preview/public/template-assets/
+apps/storefront/public/template-assets/

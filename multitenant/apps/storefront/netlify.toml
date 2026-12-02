@@ -1,0 +1,13 @@
+[build]
+  base = "multitenant"
+  command = "npm run build:storefront"
+  publish = "apps/storefront/.next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  CMS_MODE = "live"
+
+[[headers]]
+  for = "/__forms.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"

@@ -1,0 +1,33 @@
+{
+  "id": "zhongchen-industrial",
+  "name": "ZCUHMWPE · 众晨工业站",
+  "version": "1.1.0",
+  "rendererContract": 1,
+  "locales": ["en", "zh"],
+  "models": ["products", "articles", "pages"],
+  "entries": {
+    "home": "index.html",
+    "productList": "products/list.html",
+    "productDetail": "products/context.html",
+    "newsList": "news/list.html",
+    "newsDetail": "news/context.html",
+    "solutionList": "solution/list.html",
+    "solutionDetail": "solution/context.html",
+    "contact": "contact/index.html",
+    "pageDetail": "page/context.html",
+    "notFound": "404.html",
+    "homeBlock": "page/block.html",
+    "categoryList": "category/list.html"
+  },
+  "partials": {
+    "header": "header.html",
+    "banner": "banner.html",
+    "context": "context.html",
+    "footer": "footer.html"
+  },
+  "routes": "routes.json",
+  "seo": "seo.json",
+  "defaults": "defaults.json",
+  "source": "client-design/zhongchen",
+  "renderer": "cms-composition"
+}

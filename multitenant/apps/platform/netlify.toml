@@ -1,0 +1,9 @@
+[build]
+  base = "multitenant"
+  command = "npm run build:platform"
+  publish = "apps/platform/.next"
+  functions = "netlify"
+
+[build.environment]
+  NODE_VERSION = "22"
+  CMS_MODE = "live"

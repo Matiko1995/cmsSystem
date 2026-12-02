@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none">
+  <defs><linearGradient id="rail" x1="148" y1="270" x2="581" y2="544" gradientUnits="userSpaceOnUse"><stop stop-color="#93aa79"/><stop offset="1" stop-color="#6e8b58"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter></defs>
+  <ellipse cx="414" cy="507" rx="245" ry="62" fill="#657658" opacity=".17" filter="url(#shadow)"/>
+  <path d="m104 378 364-206 87 46-365 208Z" fill="url(#rail)"/><path d="m104 378 86 48v80l-86-47Z" fill="#4f6f45"/><path d="m190 426 365-208v80L190 506Z" fill="#69865a"/>
+  <path d="m125 387 364-204 25 13-364 205Z" fill="#395c35"/><path d="m125 387 25 14v55l-25-13Z" fill="#395b35"/><path d="m150 401 364-205v20L150 421Z" fill="#adc498"/>
+  <path d="m253 469 365-206 88 47-365 207Z" fill="#a2b68a"/><path d="m253 469 88 48v47l-88-47Z" fill="#5d7d4c"/><path d="m341 517 365-207v47L341 564Z" fill="#7c9864"/>
+  <path d="m270 458 363-205 54 29-363 207Z" fill="#bad0a0"/><path d="m270 458 54 31v28l-54-29Z" fill="#6d8d56"/><path d="m324 489 363-207v28L324 517Z" fill="#8daa70"/>
+  <path d="m174 266 313-177 52 28-313 179Z" fill="#e2e7d1"/><path d="m174 266 52 30v34l-52-28Z" fill="#aebb9a"/><path d="m226 296 313-179v34L226 330Z" fill="#c4d0b1"/>
+  <path d="m104 378 86 48 365-208m-365 208v80m63-37 88 48 365-207" stroke="#c2d5ac" stroke-opacity=".45"/>
+  <path d="m96 533 105 59 483-276m-588 211v13m104 45v13" stroke="#879a75" stroke-opacity=".6"/>
+  <text x="80" y="599" font-size="10" font-family="sans-serif" letter-spacing="2" fill="#677c57">PROFILE / 02</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "网站装修 / Site design",
+  "type": "object", "additionalProperties": false,
+  "required": ["brandColor", "accentColor", "pageSize", "showNews", "showSolutions", "showPreviewNotice"],
+  "properties": {
+    "brandColor": { "type": "string", "title": "品牌主色", "pattern": "^#[0-9a-fA-F]{6}$", "default": "#173f35" },
+    "accentColor": { "type": "string", "title": "强调色", "pattern": "^#[0-9a-fA-F]{6}$", "default": "#d9e7b1" },
+    "pageSize": { "type": "integer", "title": "每页内容数量", "minimum": 1, "maximum": 24, "default": 4 },
+    "showNews": { "type": "boolean", "title": "首页显示知识与动态", "default": true },
+    "showSolutions": { "type": "boolean", "title": "首页显示应用方案", "default": true },
+    "showPreviewNotice": { "type": "boolean", "title": "显示预览提示", "default": true }
+  }
+}

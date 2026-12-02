@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none">
+  <defs><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+  <ellipse cx="408" cy="523" rx="232" ry="37" fill="#6a7957" opacity=".14" filter="url(#shadow)"/>
+  <path d="m366 190 263 84-137 282-263-84Z" fill="#d0d7bf"/>
+  <path d="m366 180 263 84-137 282-263-84Z" fill="#faf8e9"/>
+  <path d="m396 233 151 48m-164-21 167 54m-180-27 122 39m-135-12 167 54m-180-27 167 54m-181-28 137 43m-150-16 167 54" stroke="#b3bea0" stroke-width="3"/>
+  <path d="m120 272 154-88 154 88-154 89Z" fill="#97ad7b"/><path d="m120 272 154 89v41l-154-87Z" fill="#536f44"/><path d="m274 361 154-89v41l-154 89Z" fill="#768f5d"/>
+  <path d="m151 228 121-69 120 69-121 69Z" fill="#e8ead4"/><path d="m151 228 120 69v29l-120-69Z" fill="#b8c5a0"/><path d="m271 297 121-69v29l-121 69Z" fill="#d2dcc0"/>
+  <path d="m152 436 274 100 12-28-274-100Z" fill="#9bac88"/><path d="m152 436 274 100v9L152 445Z" fill="#6f8260"/>
+  <path d="m174 414-6 13m25-7-6 13m25-6-6 13m25-6-6 13m25-7-6 13m25-6-6 13m25-6-6 13m25-7-6 13m25-6-6 13m25-6-6 13m25-7-6 13m25-6-6 13" stroke="#e8efdc" stroke-width="2"/>
+  <path d="m553 345 13 5 83-185-13-6Z" fill="#475f39"/><path d="m553 345 13 5-15 16Z" fill="#c4b594"/>
+  <text x="91" y="596" font-size="10" font-family="sans-serif" letter-spacing="2" fill="#677955">FIELD JOURNAL / MATERIAL NOTES</text>
+</svg>

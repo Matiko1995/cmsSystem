@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "titleSeparator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "defaultRobots": {
+      "type": "string",
+      "const": "index,follow"
+    },
+    "previewRobots": {
+      "type": "string",
+      "const": "noindex,nofollow"
+    },
+    "pages": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "enum": [
+          "home",
+          "productList",
+          "productDetail",
+          "newsList",
+          "newsDetail",
+          "solutionList",
+          "solutionDetail",
+          "contact",
+          "pageDetail",
+          "notFound"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "enum": [
+          "WebPage",
+          "CollectionPage",
+          "Product",
+          "Article",
+          "ContactPage",
+          "AboutPage"
+        ]
+      },
+      "required": [
+        "home",
+        "productList",
+        "productDetail",
+        "newsList",
+        "newsDetail",
+        "solutionList",
+        "solutionDetail",
+        "contact",
+        "pageDetail",
+        "notFound"
+      ]
+    }
+  },
+  "required": [
+    "titleSeparator",
+    "defaultRobots",
+    "previewRobots",
+    "pages"
+  ],
+  "additionalProperties": false
+}

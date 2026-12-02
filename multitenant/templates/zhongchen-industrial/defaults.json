@@ -1,0 +1,7 @@
+{
+  "theme": "industrial-engineering",
+  "homeBlocks": ["zc-hero", "section-1", "products", "applications", "capability", "material", "process", "quote", "resources"],
+  "locales": ["en", "zh"],
+  "imageDelivery": "netlify-image-cdn",
+  "storage": "netlify-blobs"
+}

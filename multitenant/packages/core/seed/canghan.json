@@ -1,0 +1,4891 @@
+{
+  "settings": {
+    "siteName": "CANGHAN",
+    "logo": null,
+    "availableLocales": [
+      "en"
+    ],
+    "tagline": {
+      "en": "Intelligent Technology",
+      "zh": ""
+    },
+    "email": "liuhuiya@canghan.net",
+    "phone": "",
+    "whatsapp": "+86 177 0157 4507",
+    "address": {
+      "en": "Jiangsu, China",
+      "zh": ""
+    },
+    "icp": "",
+    "copyright": {
+      "en": "© 2026 Suzhou Canghan Intelligent Technology Co., Ltd. All rights reserved.",
+      "zh": ""
+    },
+    "seo": {
+      "en": {
+        "title": "CANGHAN Intelligent Technology | Machine Vision Solutions for Smart Manufacturing",
+        "description": "Suzhou Canghan Intelligent Technology Co., Ltd. — professional machine vision integrator. Industrial cameras, code readers, 3D laser displacement sensors, industrial lenses and custom vision inspection solutions.",
+        "keywords": "machine vision, industrial cameras, code readers, 3D laser sensors, industrial lenses"
+      },
+      "zh": {
+        "title": "",
+        "description": "",
+        "keywords": ""
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "053a7365-2f7a-4364-8e40-c80c46ec2e1c",
+      "slug": "cameras",
+      "parentId": null,
+      "name": {
+        "en": "Industrial Cameras & Vision Sensors",
+        "zh": ""
+      },
+      "description": {
+        "en": "Area-scan CMOS cameras from 1.3MP to 25MP, high-speed series, and AI vision sensors for inline quality control.",
+        "zh": ""
+      },
+      "kind": "list",
+      "sort": 0,
+      "showInNav": true
+    },
+    {
+      "id": "8883f7d2-6ab9-49b5-8a2c-c8686993cc35",
+      "slug": "readers",
+      "parentId": null,
+      "name": {
+        "en": "Code Readers & AI Scanners",
+        "zh": ""
+      },
+      "description": {
+        "en": "High-speed 1D/2D code reading for DPM, QR and Data Matrix — robust on shiny, damaged and low-contrast surfaces.",
+        "zh": ""
+      },
+      "kind": "list",
+      "sort": 1,
+      "showInNav": true
+    },
+    {
+      "id": "547c1f81-7f2e-4cb4-8f88-b018483cab75",
+      "slug": "3d",
+      "parentId": null,
+      "name": {
+        "en": "3D Laser Profilers & Displacement Sensors",
+        "zh": ""
+      },
+      "description": {
+        "en": "Laser triangulation displacement sensors and 3D line-laser profilers for thickness, height, gap and surface measurement.",
+        "zh": ""
+      },
+      "kind": "list",
+      "sort": 2,
+      "showInNav": true
+    },
+    {
+      "id": "102e6ce9-da04-4bba-8f7f-5a589ecff317",
+      "slug": "lenses",
+      "parentId": null,
+      "name": {
+        "en": "Industrial Lenses & Inspection Solutions",
+        "zh": ""
+      },
+      "description": {
+        "en": "FA fixed-focal and telecentric lenses, plus custom machine vision inspection solutions for positioning, measurement, defect and OCR.",
+        "zh": ""
+      },
+      "kind": "list",
+      "sort": 3,
+      "showInNav": true
+    },
+    {
+      "id": "f77e3ff9-a0a3-4aac-8af6-64dc9cfbd5d0",
+      "slug": "solutions",
+      "parentId": null,
+      "name": {
+        "en": "Custom Machine Vision Inspection Solutions",
+        "zh": ""
+      },
+      "description": {
+        "en": "Positioning, dimension measurement, defect detection and OCR recognition — turnkey systems engineered for your process.",
+        "zh": ""
+      },
+      "kind": "list",
+      "sort": 4,
+      "showInNav": true
+    }
+  ],
+  "products": [
+    {
+      "slug": "hs-camera",
+      "title": {
+        "en": "Industrial High-Speed Camera Series",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Real-time streaming high-speed cameras for defect inspection and motion analysis — global shutter, ultra-high frame rates, compact portable and lab-grade models in one series.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Real-time streaming high-speed cameras for defect inspection and motion analysis — global shutter, ultra-high frame rates, compact portable and lab-grade models in one series.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "053a7365-2f7a-4364-8e40-c80c46ec2e1c",
+      "cover": "d63aae68-fba5-4893-8734-2dae8c5cc159",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "SH2 · SH3 · SH6 · SHS · AIR",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $2,999/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "Industrial High-Speed Camera Series | CANGHAN",
+          "description": "Real-time streaming high-speed cameras for defect inspection and motion analysis — global shutter, ultra-high frame rates, compact portable and lab-grade models in one series.",
+          "keywords": "hs-camera, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "34e125aa-3e91-4b16-834c-76f55e96df72",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "hikrobot-mv",
+      "title": {
+        "en": "Hikrobot MV Series Industrial Camera",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Global & rolling shutter GigE CMOS cameras from 1.3MP to 25MP for defect detection and general machine vision.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Global &amp; rolling shutter GigE CMOS cameras from 1.3MP to 25MP for defect detection and general machine vision.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "053a7365-2f7a-4364-8e40-c80c46ec2e1c",
+      "cover": "4bdc78b0-0f0c-400d-863d-553e262ded91",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "HIKROBOT",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "MV-CS · MV-CU · MV-CH",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $136.30/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "Hikrobot MV Series Industrial Camera | CANGHAN",
+          "description": "Global & rolling shutter GigE CMOS cameras from 1.3MP to 25MP for defect detection and general machine vision.",
+          "keywords": "hikrobot-mv, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "e93a530d-0a4a-4a19-8024-11abc9734c40",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "keyence-ca",
+      "title": {
+        "en": "KEYENCE CA Series 2D Area Scan Camera",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Original KEYENCE high-speed CMOS area scan cameras — mini economical, resistant and 2MP models for AOI and defect inspection.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Original KEYENCE high-speed CMOS area scan cameras — mini economical, resistant and 2MP models for AOI and defect inspection.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "053a7365-2f7a-4364-8e40-c80c46ec2e1c",
+      "cover": "9ef855f6-8248-470f-87b8-9237eb2dae5f",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "KEYENCE",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "CA · CA-035C/M · CA-H035C/M · CA-200C/M · CA-H200C/M",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $626.87/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "KEYENCE CA Series 2D Area Scan Camera | CANGHAN",
+          "description": "Original KEYENCE high-speed CMOS area scan cameras — mini economical, resistant and 2MP models for AOI and defect inspection.",
+          "keywords": "keyence-ca, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "b9f14d25-6bf9-48e3-8989-aa9c5870ab6b",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "vn-series",
+      "title": {
+        "en": "All-in-One Smart AI Vision Sensor",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Auto-focus AI vision sensor combining code reading and inspection in one compact smart camera — deep learning model available.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Auto-focus AI vision sensor combining code reading and inspection in one compact smart camera — deep learning model available.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "053a7365-2f7a-4364-8e40-c80c46ec2e1c",
+      "cover": "9119eb19-7aa1-42e8-8f57-6bb7567fed05",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "VN2000 · VN4000",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $765.46/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "All-in-One Smart AI Vision Sensor | CANGHAN",
+          "description": "Auto-focus AI vision sensor combining code reading and inspection in one compact smart camera — deep learning model available.",
+          "keywords": "vn-series, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "761f89a2-9edd-4ed8-8999-80240e67c14a",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "vs-series",
+      "title": {
+        "en": "High-Speed AI Code Reader Series",
+        "zh": ""
+      },
+      "summary": {
+        "en": "AI smart code scanners for DPM, QR and Data Matrix — from entry-level VS600 to high-performance VS2000.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>AI smart code scanners for DPM, QR and Data Matrix — from entry-level VS600 to high-performance VS2000.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "8883f7d2-6ab9-49b5-8a2c-c8686993cc35",
+      "cover": "368783cd-3563-4f97-84a8-ac80082e4b09",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "VS600 · VS800 · VS1000 · VS2000",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $215.20/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "High-Speed AI Code Reader Series | CANGHAN",
+          "description": "AI smart code scanners for DPM, QR and Data Matrix — from entry-level VS600 to high-performance VS2000.",
+          "keywords": "vs-series, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "869327fe-430a-467c-8ee8-2b9003c85e28",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "keyence-sr",
+      "title": {
+        "en": "KEYENCE Industrial Barcode Scanner",
+        "zh": ""
+      },
+      "summary": {
+        "en": "1D/2D QR code reading sensor family with high-speed decoding across the full SR series range.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>1D/2D QR code reading sensor family with high-speed decoding across the full SR series range.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "8883f7d2-6ab9-49b5-8a2c-c8686993cc35",
+      "cover": "c633ece1-5d93-4e93-8295-cdfb4c90f8e9",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "KEYENCE",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "SR1000 · SR2000 · SR700 · SR750 · SR-X",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $770.20/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "KEYENCE Industrial Barcode Scanner | CANGHAN",
+          "description": "1D/2D QR code reading sensor family with high-speed decoding across the full SR series range.",
+          "keywords": "keyence-sr, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "a028fee2-257b-4b68-8ca8-c88c7bc1fc4d",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "sd-series",
+      "title": {
+        "en": "Laser Displacement Sensor Series",
+        "zh": ""
+      },
+      "summary": {
+        "en": "From cost-effective SD-C to high-precision SGI — laser triangulation sensors for dimensional inspection, thickness and distance measurement.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>From cost-effective SD-C to high-precision SGI — laser triangulation sensors for dimensional inspection, thickness and distance measurement.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "547c1f81-7f2e-4cb4-8f88-b018483cab75",
+      "cover": "042092c8-043c-43f3-86fc-b425ff990636",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "SD · SD-C · SD22 · SD33 · SGI",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $223.90/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "Laser Displacement Sensor Series | CANGHAN",
+          "description": "From cost-effective SD-C to high-precision SGI — laser triangulation sensors for dimensional inspection, thickness and distance measurement.",
+          "keywords": "sd-series, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "9ab6d25f-65e0-4d54-8a5f-b3718d4cd44d",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "sr-series",
+      "title": {
+        "en": "Industrial 3D Line Laser Profiler",
+        "zh": ""
+      },
+      "summary": {
+        "en": "High-precision 3D vision for AOI inspection — height, gap, volume and surface profiling at line speed.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>High-precision 3D vision for AOI inspection — height, gap, volume and surface profiling at line speed.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "547c1f81-7f2e-4cb4-8f88-b018483cab75",
+      "cover": "9b12c89e-a90b-43b6-8397-0a289e43a923",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "SR · SRI Series",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $4,019.17/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "Industrial 3D Line Laser Profiler | CANGHAN",
+          "description": "High-precision 3D vision for AOI inspection — height, gap, volume and surface profiling at line speed.",
+          "keywords": "sr-series, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "71e8701e-0307-4f72-860f-20fea2fda87d",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "lens-canghan",
+      "title": {
+        "en": "CANGHAN FA Industrial Lens",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Fixed focal length optical inspection lenses from 6mm to 75mm for industrial machine vision systems.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Fixed focal length optical inspection lenses from 6mm to 75mm for industrial machine vision systems.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "102e6ce9-da04-4bba-8f7f-5a589ecff317",
+      "cover": "51738827-ef62-4053-8773-83a98ee3215a",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "1/1.8\" · 2/3\" · 1.1\" · 6–75mm",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $88.10/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "CANGHAN FA Industrial Lens | CANGHAN",
+          "description": "Fixed focal length optical inspection lenses from 6mm to 75mm for industrial machine vision systems.",
+          "keywords": "lens-canghan, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "ef5fe578-aeb5-417e-8df4-df7e73d97ce8",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "lens-hikrobot",
+      "title": {
+        "en": "HIKROBOT Fixed Focal Lens Series",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Ultra-HD fixed focal lenses with telecentric characteristics for micro-detail and high-precision industrial inspection.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Ultra-HD fixed focal lenses with telecentric characteristics for micro-detail and high-precision industrial inspection.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "102e6ce9-da04-4bba-8f7f-5a589ecff317",
+      "cover": "f8b09cea-59a7-4e3f-8219-bcd73d132f71",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "HIKROBOT",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "MVL-KF-25MP · MVL-KF-12MP · MVL-MF-10MPE",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $63.20/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "HIKROBOT Fixed Focal Lens Series | CANGHAN",
+          "description": "Ultra-HD fixed focal lenses with telecentric characteristics for micro-detail and high-precision industrial inspection.",
+          "keywords": "lens-hikrobot, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "eeb89f26-0046-4df6-8342-9c4286861193",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "lens-hikrobot-fa",
+      "title": {
+        "en": "HIKROBOT FA Industrial Lens",
+        "zh": ""
+      },
+      "summary": {
+        "en": "8mm / 12mm / 16mm / 25mm / 35mm / 50mm machine vision lenses for industrial inspection cameras.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>8mm / 12mm / 16mm / 25mm / 35mm / 50mm machine vision lenses for industrial inspection cameras.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "102e6ce9-da04-4bba-8f7f-5a589ecff317",
+      "cover": "47cb8308-9c0b-4650-8883-9df00f43a71d",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "HIKROBOT",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "8MP · 10MP · 12MP · 25MP",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $63.20/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "HIKROBOT FA Industrial Lens | CANGHAN",
+          "description": "8mm / 12mm / 16mm / 25mm / 35mm / 50mm machine vision lenses for industrial inspection cameras.",
+          "keywords": "lens-hikrobot-fa, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "cec1fcde-7ffa-45dd-8b99-0a3935f7834b",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    },
+    {
+      "slug": "custom",
+      "title": {
+        "en": "Industrial Custom Vision Inspection System",
+        "zh": ""
+      },
+      "summary": {
+        "en": "Complete inspection stations combining camera, lens, lighting and software — designed around your part, validated in our optical laboratory, and fully tested before delivery with a confirmation video. Ideal for positioning, dimensional measurement, defect detection and OCR/reading applications.",
+        "zh": ""
+      },
+      "body": {
+        "en": "<p>Complete inspection stations combining camera, lens, lighting and software — designed around your part, validated in our optical laboratory, and fully tested before delivery with a confirmation video. Ideal for positioning, dimensional measurement, defect detection and OCR/reading applications.</p>",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": "f77e3ff9-a0a3-4aac-8af6-64dc9cfbd5d0",
+      "cover": "edb202cf-90bc-48ba-8504-0368757b85e7",
+      "specifications": [
+        {
+          "label": {
+            "en": "Brand",
+            "zh": ""
+          },
+          "value": {
+            "en": "CANGHAN",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Model / series",
+            "zh": ""
+          },
+          "value": {
+            "en": "Custom Solutions",
+            "zh": ""
+          }
+        },
+        {
+          "label": {
+            "en": "Reference price",
+            "zh": ""
+          },
+          "value": {
+            "en": "from $1,599/unit",
+            "zh": ""
+          }
+        }
+      ],
+      "seo": {
+        "en": {
+          "title": "Industrial Custom Vision Inspection System | CANGHAN",
+          "description": "Complete inspection stations combining camera, lens, lighting and software — designed around your part, validated in our optical laboratory, and fully tested before delivery with a confirmation video. Ideal for positioning, dimensional measurement, defect detection and OCR/reading applications.",
+          "keywords": "custom, machine vision"
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "02e68225-a9b5-4af3-8012-838eecccc9d8",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z"
+    }
+  ],
+  "articles": [],
+  "pages": [
+    {
+      "slug": "about",
+      "title": {
+        "en": "About Us",
+        "zh": ""
+      },
+      "summary": {
+        "en": "A professional machine vision integrator founded in Suzhou, China in 2020 — combining deep optical science with real production-floor experience to serve global manufacturing.",
+        "zh": ""
+      },
+      "body": {
+        "en": "",
+        "zh": ""
+      },
+      "status": "published",
+      "categoryId": null,
+      "cover": null,
+      "specifications": [],
+      "seo": {
+        "en": {
+          "title": "About Us | CANGHAN Intelligent Technology — Machine Vision Integrator Since 2020",
+          "description": "Suzhou Canghan Intelligent Technology Co., Ltd. — technology-driven industrial machine vision provider in East China. Founding team from Keyence, Cognex & Hikvision; full-scenario vision solutions with AI inspection, 3D measurement, code reading and robotic integration.",
+          "keywords": ""
+        },
+        "zh": {
+          "title": "",
+          "description": "",
+          "keywords": ""
+        }
+      },
+      "publishedAt": null,
+      "id": "3d8bf9c1-d858-49b5-88c2-079dcb3fe58e",
+      "revision": 1,
+      "createdAt": "2026-09-04T02:59:01.000Z",
+      "updatedAt": "2026-09-04T02:59:01.000Z",
+      "blocks": {
+        "en": [
+          {
+            "id": "about-1",
+            "type": "hero",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "page-hero"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "span",
+                      "attrs": {
+                        "class": "kicker"
+                      },
+                      "children": [
+                        "About CANGHAN"
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "h1",
+                      "attrs": {},
+                      "children": [
+                        "Making Machines See, Measure & Decide"
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        "A professional machine vision integrator founded in Suzhou, China in 2020 — combining deep optical science with real production-floor experience to serve global manufacturing."
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "nav",
+                      "attrs": {
+                        "class": "breadcrumb"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            "Home"
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "sep"
+                          },
+                          "children": [
+                            "/"
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            "About Us"
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-2",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "about-intro"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "text reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "kicker"
+                              },
+                              "children": [
+                                "Who we are"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                "Born from Vision Expertise"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Suzhou Canghan Intelligent Technology Co., Ltd. is a technology-driven company deeply rooted in the industrial machine vision field in East China, dedicated to delivering full-scenario, highly adaptable vision system solutions for manufacturing customers."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Our core founding team and technical backbone all come from leading international vision companies such as ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Keyence, Cognex and Hikvision"
+                                  ]
+                                },
+                                ". With more than ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "20 years"
+                                  ]
+                                },
+                                " of first-line project implementation experience, we serve customers across electronics, automotive, new energy, semiconductors and consumer goods, and have successfully conquered numerous difficult industrial vision scenarios — building exceptional strength in tackling complex problems and delivering real-world results."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "On the R&D front, we maintain deep collaboration with talent from ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Southeast University, Shanghai Jiao Tong University and Suzhou University of Science and Technology"
+                                  ]
+                                },
+                                ", continuously strengthening original R&D and technological innovation. We also maintain ecosystem partnerships with leading companies such as ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Tencent and Hikvision"
+                                  ]
+                                },
+                                " — without blindly investing in heavy-asset pure R&D, we flexibly integrate mainstream software and hardware solutions to balance technical capability with cost control."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Our business covers the full spectrum of industrial vision applications, including visual inspection, high-precision measurement, process error-proofing, industrial code reading, AI defect appearance inspection, 3D flatness & step-height measurement and SOP behavior monitoring. We have also completed technical adaptation between vision systems and multiple types of manipulators, supporting composite applications such as flexible vibratory bowl feeding, delta-robot picking, and 2D/3D positioning for four-axis and six-axis robots — making us one of the few vision solution providers in East China that combine hard-core problem-solving capability with high cost-performance."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "media reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "img-main"
+                              },
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "attrs": {
+                                    "alt": "CANGHAN company facility",
+                                    "data-media-id": "1b177bd7-716d-4a75-8ae0-eea38d4fb050"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "img-sub"
+                              },
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "attrs": {
+                                    "alt": "CANGHAN team at work",
+                                    "data-media-id": "18033a6a-14f7-4bb9-8c32-307583f90d5b"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-3",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section section-light-alt"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "Company profile"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "Company at a Glance"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            "A registered company with a verifiable history, established technical team and proven export experience serving manufacturers worldwide."
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "glance-wrap"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "text reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "kicker ch-import-0"
+                              },
+                              "children": [
+                                "Why customers verify us"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {
+                                "class": "ch-import-1"
+                              },
+                              "children": [
+                                "A Real Company with Real Capabilities"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {
+                                "class": "ch-import-2"
+                              },
+                              "children": [
+                                "Suzhou Canghan Intelligent Technology Co., Ltd. is a legally registered Chinese company operating since ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "March 2020"
+                                  ]
+                                },
+                                ". We are a professional vision integration provider — we combine our own CANGHAN-branded product lines with partner lines from Hikrobot and Keyence to deliver complete inspection solutions."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {
+                                "class": "ch-import-2"
+                              },
+                              "children": [
+                                "Our core team comes from leading vision companies such as ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Keyence, Cognex and Hikvision"
+                                  ]
+                                },
+                                ", and we maintain deep collaboration with universities including ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Southeast University and Shanghai Jiao Tong University"
+                                  ]
+                                },
+                                ". We also partner with ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "Tencent and Hikvision"
+                                  ]
+                                },
+                                " in ecosystem cooperation."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {
+                                "class": "ch-import-2"
+                              },
+                              "children": [
+                                "Every machine we ship is assembled to a precise schedule, ",
+                                {
+                                  "tag": "strong",
+                                  "attrs": {},
+                                  "children": [
+                                    "fully tested before delivery"
+                                  ]
+                                },
+                                ", and accompanied by a testing video for your confirmation — so you always know exactly what you are receiving."
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Our professional optical laboratory supports pre-purchase testing and validation, allowing you to verify performance on your own samples before committing."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "dl",
+                          "attrs": {
+                            "class": "glance-table reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Full company name"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Suzhou Canghan Intelligent Technology Co., Ltd."
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Chinese name"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "苏州沧瀚智能科技有限公司"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Established"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "March 2020"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Business type"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Machine vision integration provider"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Headquarters"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Suzhou, Jiangsu Province, China"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Own brand"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "CANGHAN"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Partner product lines"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Hikrobot · Keyence"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Strategic partners"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Tencent · Basler · Hikvision"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Industries served"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Automotive · 3C electronics · Medical devices · Consumer goods"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "row"
+                              },
+                              "children": [
+                                {
+                                  "tag": "dt",
+                                  "attrs": {},
+                                  "children": [
+                                    "Export markets"
+                                  ]
+                                },
+                                {
+                                  "tag": "dd",
+                                  "attrs": {},
+                                  "children": [
+                                    "Global — direct international support"
+                                  ]
+                                }
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-4",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section section-dark"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head sec-head-center reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "Core values"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "Innovation · Efficiency · Pragmatism · Win-Win"
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "value-grid"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "value-card reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "num"
+                              },
+                              "children": [
+                                "01"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Innovation"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Continuous R&D with academic partners to stay ahead of inspection challenges."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "value-card reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "num"
+                              },
+                              "children": [
+                                "02"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Efficiency"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "≤4h response time and fast project delivery from quote to commissioning."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "value-card reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "num"
+                              },
+                              "children": [
+                                "03"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Pragmatism"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Solutions validated in our optical lab before they ever reach your line."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "value-card reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "num"
+                              },
+                              "children": [
+                                "04"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Win-Win"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Long-term partnerships built on on-time delivery and real production results."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-5",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head sec-head-center reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "Our journey"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "6 Years of Machine Vision Experience"
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "timeline"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "tl-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "year"
+                              },
+                              "children": [
+                                "2020"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Company Founded in Suzhou"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Established in March 2020 with a vision-integration focus, led by engineers from Keyence, Cognex and Hikvision with 20+ years of hands-on industrial experience."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "tl-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "year"
+                              },
+                              "children": [
+                                "2021 – 2023"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Building the Portfolio"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Developed CANGHAN-branded camera, code reader and laser sensor lines; forged deep partnerships with Tencent, Basler and Hikvision."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "tl-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "year"
+                              },
+                              "children": [
+                                "2023 – 2025"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Global Expansion"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Established international sales channels, opened the professional optical laboratory, and deployed solutions across automotive, 3C, medical and consumer industries worldwide."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "tl-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "span",
+                              "attrs": {
+                                "class": "year"
+                              },
+                              "children": [
+                                "Today"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h4",
+                              "attrs": {},
+                              "children": [
+                                "Serving Manufacturers Worldwide"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "A complete portfolio — industrial cameras, AI code readers, 3D laser sensors, lenses and custom inspection solutions — with on-time delivery and pre-shipment testing on every machine."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-6",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head sec-head-center reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "How we work"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "From First Contact to Delivered System"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            "A clear, transparent process — you always know what happens next, at every stage of your project."
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "steps-grid"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "01"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Requirement Consultation"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Share your inspection task with us — part size, speed, accuracy needs. We respond within 4 hours."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "02"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Optical Validation"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Camera, lens and lighting combinations are tested in our optical laboratory, often with your own samples."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "03"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Solution Design"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "We propose the right configuration — from a single sensor to a complete turnkey inspection system."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "04"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Production & Build"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Each machine is arranged with precise assembly steps and built without delay."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "05"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Pre-Delivery Testing"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "Every machine is fully tested before shipment, with a testing video recorded for your confirmation."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "div",
+                          "attrs": {
+                            "class": "step-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "step-num"
+                              },
+                              "children": [
+                                "06"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                "Delivery & Support"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                "On-time shipment worldwide, followed by ongoing technical support from our international team."
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "lab",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section section-light-alt",
+                "id": "lab"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head sec-head-center reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "Inside CANGHAN"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "Professional Optical Laboratory & Facilities"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            "Every solution is validated in our optical laboratory before delivery. Each machine is fully tested and shipped with a testing video for your confirmation."
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "photo-strip"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "figure",
+                          "attrs": {
+                            "class": "reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "img",
+                              "attrs": {
+                                "alt": "CANGHAN optical laboratory",
+                                "data-media-id": "eddec7e7-9dc5-47e7-8d57-7b562862d642"
+                              },
+                              "children": []
+                            },
+                            "\n        ",
+                            {
+                              "tag": "figcaption",
+                              "attrs": {},
+                              "children": [
+                                "Optical testing & validation"
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "figure",
+                          "attrs": {
+                            "class": "reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "img",
+                              "attrs": {
+                                "alt": "CANGHAN assembly and testing",
+                                "data-media-id": "448c7e6c-bbb6-49c6-8d4e-9915526526d9"
+                              },
+                              "children": []
+                            },
+                            "\n        ",
+                            {
+                              "tag": "figcaption",
+                              "attrs": {},
+                              "children": [
+                                "Assembly & pre-delivery testing"
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "figure",
+                          "attrs": {
+                            "class": "reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "img",
+                              "attrs": {
+                                "alt": "CANGHAN team collaboration",
+                                "data-media-id": "77120afa-47d9-403f-8993-72b0eaded7c7"
+                              },
+                              "children": []
+                            },
+                            "\n        ",
+                            {
+                              "tag": "figcaption",
+                              "attrs": {},
+                              "children": [
+                                "Engineering & support team"
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-8",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "section section-light-alt"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "sec-head sec-head-center reveal"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "span",
+                          "attrs": {
+                            "class": "kicker"
+                          },
+                          "children": [
+                            "Common questions"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            "Answers Before You Ask"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            "Frequently asked questions from customers researching us as a partner."
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "faq-list"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "Is CANGHAN a manufacturer or a trading company?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "We are a professional machine vision integration provider. We develop and deliver complete inspection solutions — combining our own CANGHAN-branded cameras, code readers and laser sensors with partner product lines (Hikrobot, Keyence) and custom engineering. This lets us recommend the right hardware for each application rather than pushing a single product line."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "How long has the company been operating?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "We were established in March 2020 and have been deeply involved in machine vision for over 6 years, serving manufacturers in automotive, 3C electronics, medical devices and consumer goods."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "Can you provide custom or turnkey inspection solutions?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "Yes. Beyond standard products, we deliver custom machine vision inspection solutions covering positioning, dimension measurement, defect detection and OCR recognition. Sample parts and drawings can be evaluated in our optical laboratory before you commit."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "How is product quality assured before shipment?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "Every machine follows precise assembly steps with no delay, is fully tested before delivery, and we record a testing video for your confirmation. This means you can verify performance before the unit even leaves our facility."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "Do you support international customers?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "Yes — the majority of our customers are international. We export worldwide with an experienced international team, respond to inquiries within 4 hours, and provide customized solutions and technical support tailored to each customer's requirements."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "details",
+                          "attrs": {
+                            "class": "faq-item reveal"
+                          },
+                          "children": [
+                            "\n        ",
+                            {
+                              "tag": "summary",
+                              "attrs": {},
+                              "children": [
+                                "How do I get a quote?"
+                              ]
+                            },
+                            "\n        ",
+                            {
+                              "tag": "div",
+                              "attrs": {
+                                "class": "faq-body"
+                              },
+                              "children": [
+                                "\n          ",
+                                {
+                                  "tag": "p",
+                                  "attrs": {},
+                                  "children": [
+                                    "Send an inquiry through the contact form or email us directly. Include your application details — part size, line speed, accuracy requirements — and our engineers will come back with a recommendation and quotation, typically within 4 hours."
+                                  ]
+                                },
+                                "\n        "
+                              ]
+                            },
+                            "\n      "
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          },
+          {
+            "id": "about-9",
+            "type": "editorial",
+            "tree": {
+              "tag": "section",
+              "attrs": {
+                "class": "cta-band"
+              },
+              "children": [
+                "\n  ",
+                {
+                  "tag": "div",
+                  "attrs": {
+                    "class": "container"
+                  },
+                  "children": [
+                    "\n    ",
+                    {
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        "Let's Solve Your Inspection Challenge"
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        "Talk to our engineers about your application — positioning, measurement, defect detection or code reading."
+                      ]
+                    },
+                    "\n    ",
+                    {
+                      "tag": "div",
+                      "attrs": {
+                        "class": "cta-row"
+                      },
+                      "children": [
+                        "\n      ",
+                        {
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact",
+                            "class": "btn btn-primary"
+                          },
+                          "children": [
+                            "Contact Our Team"
+                          ]
+                        },
+                        "\n      ",
+                        {
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/products",
+                            "class": "btn btn-ghost"
+                          },
+                          "children": [
+                            "Browse Products"
+                          ]
+                        },
+                        "\n    "
+                      ]
+                    },
+                    "\n  "
+                  ]
+                },
+                "\n"
+              ]
+            }
+          }
+        ],
+        "zh": []
+      }
+    }
+  ],
+  "home": {
+    "en": {
+      "version": 1,
+      "blocks": [
+        {
+          "id": "index-1",
+          "type": "hero",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "hero"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "hero-grid-lines"
+                },
+                "children": []
+              },
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "hero-copy"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "hero-badge"
+                        },
+                        "children": [
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "dot"
+                            },
+                            "children": []
+                          },
+                          "Industrial Machine Vision Specialist — Since 2020"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h1",
+                        "attrs": {},
+                        "children": [
+                          "Precision Vision for",
+                          {
+                            "tag": "br",
+                            "attrs": {},
+                            "children": []
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "grad"
+                            },
+                            "children": [
+                              "Intelligent Manufacturing"
+                            ]
+                          }
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "p",
+                        "attrs": {
+                          "class": "hero-sub"
+                        },
+                        "children": [
+                          "CANGHAN designs and delivers industrial cameras, high-speed code readers, laser displacement sensors and turnkey vision inspection systems — empowering factories worldwide to see, measure and decide with micron-level accuracy."
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "hero-cta"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "href": "/products",
+                              "class": "btn btn-primary"
+                            },
+                            "children": [
+                              "\n          Explore Products\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M5 12h14M13 6l6 6-6 6"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "href": "/contact",
+                              "class": "btn btn-ghost"
+                            },
+                            "children": [
+                              "Talk to an Engineer"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "hero-contact"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "hc-label"
+                            },
+                            "children": [
+                              "Direct contact"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "wa-link",
+                              "href": "https://wa.me/8617701574507"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          WhatsApp: +86 177 0157 4507\n        "
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "mail-link",
+                              "href": "mailto:liuhuiya@canghan.net"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "rect",
+                                    "attrs": {
+                                      "x": "2",
+                                      "y": "4",
+                                      "width": "20",
+                                      "height": "16",
+                                      "rx": "2"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "m2 7 10 6 10-6"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          Email: liuhuiya@canghan.net\n        "
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n      ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "hero-visual"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "ring"
+                        },
+                        "children": []
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "main-img"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "img",
+                            "attrs": {
+                              "alt": "CANGHAN machine vision product line — sensors, vision systems, code readers and industrial cameras",
+                              "data-media-id": "e45528ab-a434-4de6-86d3-3f0e40bcf94f"
+                            },
+                            "children": []
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "hero-note"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "span",
+                            "attrs": {
+                              "class": "dot"
+                            },
+                            "children": []
+                          },
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {},
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "b",
+                                "attrs": {},
+                                "children": [
+                                  "Quick response"
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "note-sub"
+                                },
+                                "children": [
+                                  "Average ≤ 4 hours · 95%+ rate"
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "hero-stats"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "stat"
+                        },
+                        "children": [
+                          {
+                            "tag": "b",
+                            "attrs": {},
+                            "children": [
+                              "6+"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "Years in machine vision"
+                            ]
+                          }
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "stat"
+                        },
+                        "children": [
+                          {
+                            "tag": "b",
+                            "attrs": {},
+                            "children": [
+                              "≤4h"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "Response time"
+                            ]
+                          }
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "stat"
+                        },
+                        "children": [
+                          {
+                            "tag": "b",
+                            "attrs": {},
+                            "children": [
+                              "95%+"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "Response rate"
+                            ]
+                          }
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "stat"
+                        },
+                        "children": [
+                          {
+                            "tag": "b",
+                            "attrs": {},
+                            "children": [
+                              "100%"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": {},
+                            "children": [
+                              "Pre-delivery tested"
+                            ]
+                          }
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-2",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "section"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "sec-head sec-head-center reveal"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "kicker"
+                        },
+                        "children": [
+                          "What we offer"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h2",
+                        "attrs": {},
+                        "children": [
+                          "Complete Machine Vision Portfolio"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          "From standalone sensors to fully integrated inspection systems — product families and custom solutions covering every stage of the visual inspection process."
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "cat-grid",
+                      "data-component": "categories"
+                    },
+                    "children": []
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-3",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "section section-dark"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "sec-head sec-head-center reveal"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "kicker"
+                        },
+                        "children": [
+                          "Why CANGHAN"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h2",
+                        "attrs": {},
+                        "children": [
+                          "Engineered by Experts, Trusted by Industry"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          "Built by engineers from Keyence, Cognex and Hikvision — combining deep optical science with 20+ years of real production-floor experience."
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "why-grid"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "circle",
+                                    "attrs": {
+                                      "cx": "9",
+                                      "cy": "7",
+                                      "r": "4"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "Professional Technical Team"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Core team from leading vision companies — Keyence, Cognex, Hikvision — with 20+ years of hands-on project experience and continuous innovation."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "circle",
+                                    "attrs": {
+                                      "cx": "12",
+                                      "cy": "12",
+                                      "r": "10"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 6v6l4 2"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "6 Years Deep Experience"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Since 2020, committed to providing comprehensive machine vision solutions for global manufacturing, guided by Innovation, Efficiency, Pragmatism and Win-Win."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M20 6 9 17l-5-5"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "On-Time Delivery"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Precise assembly steps with no delay. Every machine is fully tested before shipment, with a testing video for your confirmation."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "circle",
+                                    "attrs": {
+                                      "cx": "12",
+                                      "cy": "12",
+                                      "r": "3"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "Professional Optical Lab"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Our in-house optical laboratory supports pre-purchase testing and validation, ensuring excellent performance in your real application."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "circle",
+                                    "attrs": {
+                                      "cx": "12",
+                                      "cy": "8",
+                                      "r": "6"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "Global Partners"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Deep partnerships with renowned enterprises such as Tencent, Basler and Hikvision, advancing intelligent manufacturing worldwide."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "why-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ic"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "none",
+                                  "stroke": "currentColor",
+                                  "stroke-width": "2",
+                                  "stroke-linecap": "round",
+                                  "stroke-linejoin": "round"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M3 3v18h18"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "rect",
+                                    "attrs": {
+                                      "x": "7",
+                                      "y": "12",
+                                      "width": "3",
+                                      "height": "6"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "rect",
+                                    "attrs": {
+                                      "x": "12",
+                                      "y": "8",
+                                      "width": "3",
+                                      "height": "10"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "rect",
+                                    "attrs": {
+                                      "x": "17",
+                                      "y": "5",
+                                      "width": "3",
+                                      "height": "13"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h3",
+                            "attrs": {},
+                            "children": [
+                              "Custom Solutions"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Positioning, dimension measurement, defect detection and OCR recognition — tailored vision inspection solutions for your exact process."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-4",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "section"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "sec-head sec-head-center reveal"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "kicker"
+                        },
+                        "children": [
+                          "Applications"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h2",
+                        "attrs": {},
+                        "children": [
+                          "Deployed Across Key Industries"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          "Our products and services are widely applied in automotive, 3C electronics, medical devices and consumer goods manufacturing."
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "industry-grid"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "industry-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "num"
+                            },
+                            "children": [
+                              "01"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h4",
+                            "attrs": {},
+                            "children": [
+                              "Automotive"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Part positioning, surface defect detection and dimensional measurement on assembly lines."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "industry-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "num"
+                            },
+                            "children": [
+                              "02"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h4",
+                            "attrs": {},
+                            "children": [
+                              "3C Electronics"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "High-speed code reading, component inspection and AOI for PCB and precision electronics."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "industry-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "num"
+                            },
+                            "children": [
+                              "03"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h4",
+                            "attrs": {},
+                            "children": [
+                              "Medical Devices"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Traceability code verification, cleanliness and packaging inspection with DPM reading."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "industry-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "num"
+                            },
+                            "children": [
+                              "04"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "h4",
+                            "attrs": {},
+                            "children": [
+                              "Consumer Goods"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Label, cap and fill-level checks plus barcode verification on fast-moving lines."
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-5",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "section"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "sec-head sec-head-center reveal"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "kicker"
+                        },
+                        "children": [
+                          "Trusted partners"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h2",
+                        "attrs": {},
+                        "children": [
+                          "Backed by Industry Leaders"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          "We build on deep partnerships with renowned international enterprises to deliver reliable, field-proven vision technology."
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "brand-wall"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "brand-wall-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "logo-txt"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "sq sq-tx"
+                                },
+                                "children": [
+                                  "TX"
+                                ]
+                              },
+                              "Tencent"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Strategic partnership advancing intelligent manufacturing technology"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "brand-wall-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "logo-txt"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "sq sq-bs"
+                                },
+                                "children": [
+                                  "BS"
+                                ]
+                              },
+                              "Basler"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Collaboration on industrial camera technology and imaging quality"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "brand-wall-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "logo-txt"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "sq sq-hv"
+                                },
+                                "children": [
+                                  "HV"
+                                ]
+                              },
+                              "Hikvision"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Deep cooperation in vision hardware and smart sensing"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "brand-wall-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "logo-txt"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "sq sq-hk"
+                                },
+                                "children": [
+                                  "HK"
+                                ]
+                              },
+                              "Hikrobot"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Authorized product line — industrial cameras and lenses"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "brand-wall-item reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "logo-txt"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "sq sq-ky"
+                                },
+                                "children": [
+                                  "KY"
+                                ]
+                              },
+                              "Keyence"
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "Founded in collaboration with a top-tier vision company"
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-6",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "section section-dark"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "sec-head sec-head-center reveal"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "span",
+                        "attrs": {
+                          "class": "kicker"
+                        },
+                        "children": [
+                          "Our customers say"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "h2",
+                        "attrs": {},
+                        "children": [
+                          "Trusted on Real Production Lines"
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "testi-grid"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "testi-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "stars"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "\"The machine is very sensitive and user-friendly, providing an excellent experience. Setup was smooth and the support team guided us through every step.\""
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "who"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "avatar avatar-1"
+                                },
+                                "children": [
+                                  "A"
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "b",
+                                    "attrs": {},
+                                    "children": [
+                                      "Adam"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {},
+                                    "children": [
+                                      "Production Manager, Automotive"
+                                    ]
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "testi-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "stars"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "\"Scanning is fast and accurate, very convenient to use. I love it! The code reader handles our DPM codes without a single miss.\""
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "who"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "avatar avatar-2"
+                                },
+                                "children": [
+                                  "H"
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "b",
+                                    "attrs": {},
+                                    "children": [
+                                      "Herbert"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {},
+                                    "children": [
+                                      "Quality Engineer, Electronics"
+                                    ]
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "testi-card reveal"
+                        },
+                        "children": [
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "stars"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "viewBox": "0 0 24 24",
+                                  "fill": "currentColor"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "p",
+                            "attrs": {},
+                            "children": [
+                              "\"Custom inspection solution delivered exactly as specified — positioning, measurement and OCR all in one station. Pre-shipment test video made commissioning effortless.\""
+                            ]
+                          },
+                          "\n        ",
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "who"
+                            },
+                            "children": [
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "avatar avatar-1"
+                                },
+                                "children": [
+                                  "L"
+                                ]
+                              },
+                              "\n          ",
+                              {
+                                "tag": "span",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "b",
+                                    "attrs": {},
+                                    "children": [
+                                      "Leo"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": {},
+                                    "children": [
+                                      "Automation Lead, Medical Devices"
+                                    ]
+                                  }
+                                ]
+                              },
+                              "\n        "
+                            ]
+                          },
+                          "\n      "
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        },
+        {
+          "id": "index-7",
+          "type": "editorial",
+          "tree": {
+            "tag": "section",
+            "attrs": {
+              "class": "cta-band"
+            },
+            "children": [
+              "\n  ",
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "container"
+                },
+                "children": [
+                  "\n    ",
+                  {
+                    "tag": "h2",
+                    "attrs": {},
+                    "children": [
+                      "Have a Vision Challenge?"
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "p",
+                    "attrs": {},
+                    "children": [
+                      "Tell us about your inspection task — our engineers will recommend the right camera, lens, lighting and software combination, validated in our optical lab."
+                    ]
+                  },
+                  "\n    ",
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "cta-row"
+                    },
+                    "children": [
+                      "\n      ",
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "/contact",
+                          "class": "btn btn-primary"
+                        },
+                        "children": [
+                          "Request a Quote"
+                        ]
+                      },
+                      "\n      ",
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "href": "/products",
+                          "class": "btn btn-ghost"
+                        },
+                        "children": [
+                          "Browse Products"
+                        ]
+                      },
+                      "\n    "
+                    ]
+                  },
+                  "\n  "
+                ]
+              },
+              "\n"
+            ]
+          }
+        }
+      ],
+      "header": {
+        "tag": "div",
+        "attrs": {},
+        "children": []
+      },
+      "footer": {
+        "tag": "div",
+        "attrs": {},
+        "children": []
+      }
+    },
+    "zh": {
+      "version": 1,
+      "blocks": [],
+      "header": {
+        "tag": "div",
+        "attrs": {},
+        "children": []
+      },
+      "footer": {
+        "tag": "div",
+        "attrs": {},
+        "children": []
+      }
+    }
+  }
+}

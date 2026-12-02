@@ -1,0 +1,386 @@
+/* =============================================================================
+ * ZCUHMWPE · 首页整体样式系统 —— homepage.css
+ * -----------------------------------------------------------------------------
+ * 令牌来源：**直接沿用现站 https://www.zcuhmwpe.com/assets/styles.css 的既有变量**
+ *   --ink #172027 · --muted #60717f · --line #d9e1e7 · --panel #fff · --soft #f4f7f9
+ *   --steel #344654 · --teal #0a7c86 · --teal-dark #065e66 · --amber #d99524
+ *   --shadow 0 18px 42px rgba(19,37,49,.12) · 容器 1280px · gutter clamp(20px,3vw,48px)
+ *   --motion-* 150/380/520ms + cubic-bezier(.22,1,.36,1) · 卡片位移 6px · 产品图 4:3
+ *   → 新首页不是另起一套品牌色，而是把现站令牌**扩成完整的设计系统**，保证重建后
+ *     与存量视觉连续、客户不会觉得"换了个牌子"。
+ *
+ * 新增令牌（现站没有、首页需要的部分）：
+ *   · 暗场三阶（承接首屏体素动画的深色底）    --dark / --dark-2 / --dark-3
+ *   · 琥珀双色：浅底用 --amber(#d99524)，暗底用 --amber-bright(#f2b63e) —— 同一色相，
+ *     仅按背景明度取不同亮度，保证暗场上的对比度（这也是首屏动画里已在用的强调色）
+ *   · 字号阶 / 间距节奏 / 圆角（工业风取小圆角）/ 蓝图网格线
+ *   · 等宽字体栈：所有规格、编号、参数用 mono，强化"工程/检测"的专业感
+ * ========================================================================== */
+
+.zc-home,
+.zc-home *,
+.zc-home *::before,
+.zc-home *::after { box-sizing: border-box; }
+
+.zc-home {
+  /* ---- 现站既有令牌 ---- */
+  --ink: #172027;
+  --muted: #60717f;
+  --line: #d9e1e7;
+  --panel: #ffffff;
+  --soft: #f4f7f9;
+  --steel: #344654;
+  --teal: #0a7c86;
+  --teal-dark: #065e66;
+  --amber: #d99524;
+  --shadow: 0 18px 42px rgba(19, 37, 49, 0.12);
+  --site-container: 1280px;
+  --site-gutter: clamp(20px, 3vw, 48px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 150ms;
+  --medium: 380ms;
+  --slow: 520ms;
+  --lift: 6px;
+
+  /* ---- 首页新增令牌 ---- */
+  --dark: #0e141a;
+  --dark-2: #141c24;
+  --dark-3: #1b242e;
+  --amber-bright: #f2b63e;
+  --amber-deep: #b8781a;
+
+  --on-dark: #ffffff;
+  --on-dark-soft: rgba(226, 233, 239, 0.78);
+  --on-dark-mute: rgba(226, 233, 239, 0.56);
+  --hairline-dark: rgba(255, 255, 255, 0.12);
+
+  --r-s: 3px;
+  --r-m: 5px;
+  --r-l: 8px;
+
+  --section-y: clamp(56px, 7vw, 104px);
+  --section-y-sm: clamp(44px, 5vw, 72px);
+
+  --fs-h2: clamp(23px, 2.4vw, 34px);
+  --fs-h3: clamp(17px, 1.35vw, 19px);
+  --fs-body: clamp(14.5px, 1.05vw, 16px);
+  --fs-small: 13.5px;
+  --fs-micro: 11.5px;
+
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --grid-light: rgba(23, 32, 39, 0.055);
+  --grid-dark: rgba(255, 255, 255, 0.06);
+
+  margin: 0;
+  background: var(--panel);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* 兜底：任何视口/任何区块异常都不产生横向滚动条（宽表用容器内滚动处理） */
+  overflow-x: clip;
+}
+
+/* ------------------------------------------------------------------ 骨架 */
+.zc-home__wrap {
+  width: 100%;
+  max-width: var(--site-container);
+  margin: 0 auto;
+  padding-inline: var(--site-gutter);
+}
+
+.zc-sec { padding-block: var(--section-y); }
+.zc-sec--tight { padding-block: var(--section-y-sm); }
+.zc-sec--soft { background: var(--soft); border-block: 1px solid var(--line); }
+.zc-sec--dark { background: var(--dark); color: var(--on-dark); }
+.zc-sec--dark + .zc-sec--dark { border-top: 1px solid var(--hairline-dark); }
+
+/* ------------------------------------------------------------ 区块头与按钮 */
+.zc-sec__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(18px, 4vw, 56px);
+  align-items: end;
+  margin-bottom: clamp(26px, 3.2vw, 50px);
+}
+.zc-sec__label {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin: 0 0 14px;
+  font-family: var(--mono); font-size: var(--fs-micro);
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--teal);
+}
+.zc-sec__label::before { content: ""; width: 26px; height: 1px; background: currentColor; opacity: 0.85; }
+.zc-sec--dark .zc-sec__label { color: var(--amber-bright); }
+.zc-sec__title { margin: 0; font-size: var(--fs-h2); line-height: 1.18; letter-spacing: -0.012em; font-weight: 650; }
+.zc-sec__intro { margin: 12px 0 0; color: var(--muted); max-width: 56ch; }
+.zc-sec--dark .zc-sec__intro { color: var(--on-dark-soft); }
+.zc-sec__aside { display: flex; align-items: flex-end; justify-content: flex-end; gap: 14px; flex-wrap: wrap; }
+
+.zc-link { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-small); font-weight: 600; color: var(--teal); text-decoration: none; }
+.zc-link::after { content: "→"; transition: transform var(--fast) var(--ease); }
+.zc-link:hover::after { transform: translateX(3px); }
+.zc-sec--dark .zc-link { color: var(--amber-bright); }
+
+.zc-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 13px 22px; border-radius: var(--r-s);
+  font-size: 14.5px; font-weight: 600; text-decoration: none;
+  border: 1px solid transparent; cursor: pointer;
+  transition: transform var(--fast) var(--ease), background-color var(--fast) linear, border-color var(--fast) linear;
+}
+.zc-btn:hover { transform: translateY(-1px); }
+.zc-btn--primary { background: linear-gradient(180deg, #f6c45c, #dd9a1f); color: #151a20; }
+.zc-btn--solid { background: var(--teal); color: #fff; }
+.zc-btn--solid:hover { background: var(--teal-dark); }
+.zc-btn--outline { border-color: var(--line); color: var(--ink); background: var(--panel); }
+.zc-btn--outline:hover { border-color: var(--teal); color: var(--teal); }
+.zc-btn--ghost-dark { border-color: var(--hairline-dark); color: var(--on-dark); }
+.zc-btn--ghost-dark:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.35); }
+.zc-btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.zc-sec--dark .zc-btn:focus-visible { outline-color: var(--amber-bright); }
+
+/* ------------------------------------------------------------------ 卡片 */
+.zc-card {
+  position: relative; display: flex; flex-direction: column;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-m);
+  overflow: hidden; text-decoration: none; color: inherit;
+  transition: transform var(--medium) var(--ease), border-color var(--fast) linear, box-shadow var(--medium) var(--ease);
+}
+.zc-card:hover { transform: translateY(calc(var(--lift) * -1)); border-color: rgba(10, 124, 134, 0.45); box-shadow: var(--shadow); }
+.zc-card:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.zc-card__body { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px 20px; flex: 1; }
+.zc-card__title { margin: 0; font-size: var(--fs-h3); font-weight: 650; letter-spacing: -0.006em; }
+.zc-card__text { margin: 0; color: var(--muted); font-size: var(--fs-small); line-height: 1.62; }
+.zc-card__foot { margin-top: auto; padding-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.zc-card__spec { font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.06em; color: var(--steel); }
+
+/* 图片位：蓝图网格占位（不伪造照片；正式上线替换为实拍图并保持同一比例） */
+.zc-media {
+  position: relative; aspect-ratio: 4 / 3; border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(var(--grid-light) 1px, transparent 1px) 0 0 / 100% 28px,
+    linear-gradient(90deg, var(--grid-light) 1px, transparent 1px) 0 0 / 28px 100%,
+    linear-gradient(135deg, #eef3f6 0%, #e3ebf0 100%);
+}
+.zc-media--wide { aspect-ratio: 16 / 9; }
+.zc-media__tag {
+  position: absolute; left: 12px; bottom: 10px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--muted); background: rgba(255, 255, 255, 0.86);
+  border: 1px solid var(--line); border-radius: var(--r-s); padding: 3px 7px;
+}
+/* ------------------------------------------------------------ 顶部导航栏 */
+.zc-topbar { background: var(--dark); color: var(--on-dark); border-bottom: 1px solid var(--hairline-dark); }
+.zc-topbar__inner {
+  display: flex; align-items: center; gap: clamp(16px, 2.4vw, 34px);
+  min-height: 68px; padding-block: 10px;
+}
+.zc-logo { display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; color: var(--on-dark); font-weight: 700; letter-spacing: 0.02em; }
+.zc-logo__mark { font-family: var(--mono); font-size: 18px; color: var(--amber-bright); }
+.zc-logo__sub { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-dark-mute); }
+.zc-nav { display: flex; align-items: center; gap: clamp(14px, 1.7vw, 26px); margin-left: auto; }
+.zc-nav a { color: var(--on-dark-soft); text-decoration: none; font-size: 14px; font-weight: 500; padding-block: 6px; border-bottom: 1px solid transparent; }
+.zc-nav a:hover, .zc-nav a[aria-current="page"] { color: var(--on-dark); border-bottom-color: var(--amber-bright); }
+.zc-topbar__tools { display: flex; align-items: center; gap: 12px; padding-left: clamp(12px, 1.6vw, 22px); border-left: 1px solid var(--hairline-dark); }
+.zc-lang { display: inline-flex; border: 1px solid var(--hairline-dark); border-radius: var(--r-s); overflow: hidden; }
+.zc-lang a { padding: 5px 9px; font-family: var(--mono); font-size: 11.5px; text-decoration: none; color: var(--on-dark-soft); }
+.zc-lang a[aria-current="true"] { background: rgba(255, 255, 255, 0.1); color: var(--on-dark); }
+
+/* ------------------------------------------------------------ 产品家族网格 */
+.zc-products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); }
+.zc-card--family .zc-card__title { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.zc-card--family .zc-card__idx { font-family: var(--mono); font-size: var(--fs-micro); color: var(--muted); letter-spacing: 0.1em; }
+.zc-card--family:hover .zc-card__idx { color: var(--teal); }
+
+/* 家族卡的规格行：mono 小字 + 细分隔线，制造"数据表"观感 */
+.zc-specs { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 2px 0 0; padding: 0; list-style: none; }
+.zc-specs li { font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.04em; color: var(--steel); position: relative; }
+.zc-specs li + li::before { content: ""; position: absolute; left: -8px; top: 50%; width: 3px; height: 3px; background: var(--line); transform: translateY(-50%); }
+
+/* 首屏下方的信任条（承接 hero 数据条，浅底版本） */
+.zc-trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); background: var(--panel); }
+.zc-trust__item { padding: 20px var(--site-gutter); border-left: 1px solid var(--line); }
+.zc-trust__item:first-child { border-left: 0; }
+.zc-trust__v { display: block; font-family: var(--mono); font-size: 17px; font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
+.zc-trust__l { display: block; margin-top: 4px; font-size: var(--fs-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+/* ------------------------------------------------------------ 应用行业网格 */
+.zc-apps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; }
+.zc-app {
+  display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 20px;
+  background: var(--panel); text-decoration: none; color: inherit;
+  transition: background-color var(--fast) linear;
+}
+.zc-app:hover { background: #fbfdfe; }
+.zc-app__idx { font-family: var(--mono); font-size: var(--fs-micro); color: var(--teal); letter-spacing: 0.12em; }
+.zc-app__name { font-size: 15px; font-weight: 600; letter-spacing: -0.004em; }
+.zc-app__note { font-size: var(--fs-small); color: var(--muted); line-height: 1.55; }
+.zc-app:hover .zc-app__name { color: var(--teal); }
+
+/* ------------------------------------------------------- 暗场：能力与质量 */
+.zc-cap { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); gap: clamp(24px, 4vw, 60px); align-items: start; }
+.zc-cap__list { margin: clamp(22px, 2.6vw, 34px) 0 0; padding: 0; list-style: none; display: grid; gap: 1px; background: var(--hairline-dark); border: 1px solid var(--hairline-dark); border-radius: var(--r-m); overflow: hidden; }
+.zc-cap__item { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 14px; padding: 16px 18px; background: var(--dark-2); }
+.zc-cap__idx { font-family: var(--mono); font-size: var(--fs-micro); color: var(--amber-bright); letter-spacing: 0.1em; padding-top: 3px; }
+.zc-cap__name { margin: 0 0 4px; font-size: 15.5px; font-weight: 600; color: var(--on-dark); }
+.zc-cap__desc { margin: 0; font-size: var(--fs-small); color: var(--on-dark-soft); line-height: 1.62; }
+
+/* 规格面板：mono 表格式排布，像检测报告 */
+.zc-panel {
+  background: linear-gradient(180deg, var(--dark-2), var(--dark-3));
+  border: 1px solid var(--hairline-dark); border-radius: var(--r-m); overflow: hidden;
+}
+.zc-panel__head { padding: 16px 18px; border-bottom: 1px solid var(--hairline-dark); }
+.zc-panel__title { margin: 0; font-size: 14px; font-weight: 600; color: var(--on-dark); }
+.zc-panel__note { margin: 4px 0 0; font-family: var(--mono); font-size: var(--fs-micro); color: var(--on-dark-mute); letter-spacing: 0.06em; }
+.zc-rows { margin: 0; padding: 0; }
+.zc-rows__row { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--hairline-dark); }
+.zc-rows__row:last-child { border-bottom: 0; }
+.zc-rows__k { font-size: var(--fs-micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-dark-mute); }
+.zc-rows__v { font-family: var(--mono); font-size: 12.5px; color: var(--on-dark); text-align: right; }
+.zc-panel__foot { padding: 14px 18px; border-top: 1px solid var(--hairline-dark); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.zc-panel__foot span { font-family: var(--mono); font-size: var(--fs-micro); color: var(--on-dark-mute); }
+/* ------------------------------------------------------------ 材料对比表 */
+.zc-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--panel); }
+.zc-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: var(--fs-small); }
+.zc-table caption { caption-side: top; text-align: left; padding: 14px 18px; font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.06em; color: var(--muted); border-bottom: 1px solid var(--line); }
+.zc-table th, .zc-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+.zc-table thead th { font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); background: var(--soft); }
+.zc-table tbody th { font-weight: 600; color: var(--ink); }
+.zc-table td { font-family: var(--mono); color: var(--steel); }
+.zc-table tbody tr:last-child th, .zc-table tbody tr:last-child td { border-bottom: 0; }
+.zc-table tbody tr:hover { background: #fbfdfe; }
+.zc-rate { display: inline-flex; gap: 3px; vertical-align: middle; }
+.zc-rate i { width: 9px; height: 4px; border-radius: 1px; background: var(--line); }
+.zc-rate i.on { background: var(--teal); }
+/* 窄屏表格可横滑的提示（默认隐藏，≤900px 显示） */
+.zc-table__hint { display: none; margin: 0 0 10px; font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.08em; color: var(--muted); }
+
+/* ------------------------------------------------------------ 订货流程 */
+.zc-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; }
+.zc-step { position: relative; background: var(--panel); padding: 22px 20px 24px; }
+.zc-step__no { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; color: var(--teal); }
+.zc-step__name { margin: 10px 0 6px; font-size: 15.5px; font-weight: 600; letter-spacing: -0.004em; }
+.zc-step__desc { margin: 0; font-size: var(--fs-small); color: var(--muted); line-height: 1.6; }
+.zc-step::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--amber); transition: width var(--medium) var(--ease); }
+.zc-step:hover::after { width: 100%; }
+
+/* ------------------------------------------------------------ 双向 CTA 带 */
+.zc-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); }
+.zc-cta__card {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: clamp(22px, 2.6vw, 34px);
+  border: 1px solid var(--hairline-dark); border-radius: var(--r-m);
+  background:
+    linear-gradient(var(--grid-dark) 1px, transparent 1px) 0 0 / 100% 30px,
+    linear-gradient(90deg, var(--grid-dark) 1px, transparent 1px) 0 0 / 30px 100%,
+    linear-gradient(160deg, var(--dark-2) 0%, var(--dark-3) 100%);
+}
+.zc-cta__card h3 { margin: 0; font-size: clamp(18px, 1.7vw, 22px); font-weight: 650; color: var(--on-dark); }
+.zc-cta__card p { margin: 0; color: var(--on-dark-soft); font-size: var(--fs-small); max-width: 46ch; }
+.zc-cta__actions { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; }
+.zc-cta__meta { margin-top: 4px; font-family: var(--mono); font-size: var(--fs-micro); color: var(--on-dark-mute); letter-spacing: 0.06em; }
+
+/* ------------------------------------------------------------ 技术资源卡 */
+.zc-resources { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 22px); }
+.zc-res { display: flex; flex-direction: column; gap: 10px; padding: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-m); text-decoration: none; color: inherit; transition: border-color var(--fast) linear, transform var(--medium) var(--ease); }
+.zc-res:hover { border-color: rgba(10, 124, 134, 0.45); transform: translateY(calc(var(--lift) * -0.6)); }
+.zc-res__tag { font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); }
+.zc-res__title { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.4; }
+.zc-res__text { margin: 0; color: var(--muted); font-size: var(--fs-small); }
+/* ------------------------------------------------------------------ 页脚 */
+.zc-foot { background: var(--dark); color: var(--on-dark); padding-block: clamp(42px, 5vw, 70px) 0; }
+.zc-foot__grid { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(4, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+.zc-foot__brand p { margin: 12px 0 0; color: var(--on-dark-soft); font-size: var(--fs-small); max-width: 40ch; }
+.zc-foot__contact { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.zc-foot__contact li { font-family: var(--mono); font-size: 12.5px; color: var(--on-dark-soft); }
+.zc-foot__contact a { color: var(--on-dark); text-decoration: none; border-bottom: 1px solid var(--hairline-dark); }
+.zc-foot__col h4 { margin: 0 0 12px; font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-dark-mute); font-weight: 500; }
+.zc-foot__col ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.zc-foot__col a { color: var(--on-dark-soft); text-decoration: none; font-size: 14px; }
+.zc-foot__col a:hover { color: var(--amber-bright); }
+.zc-foot__bar { margin-top: clamp(28px, 3.2vw, 50px); border-top: 1px solid var(--hairline-dark); padding-block: 18px; display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; justify-content: space-between; }
+.zc-foot__bar p { margin: 0; font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: 0.04em; color: var(--on-dark-mute); }
+
+/* ------------------------------------------- 待补内容标注（交付时便于识别） */
+.zc-ph { font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; color: var(--amber-deep); background: rgba(217, 149, 36, 0.07); border: 1px solid rgba(217, 149, 36, 0.26); border-radius: var(--r-s); padding: 1px 5px; }
+.zc-sec--dark .zc-ph { color: var(--amber-bright); }
+
+/* ---------------------------------------------------------------- 响应式 */
+@media (max-width: 1100px) {
+  .zc-products, .zc-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zc-apps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .zc-cap { grid-template-columns: minmax(0, 1fr); }
+  .zc-sec__head { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .zc-sec__aside { justify-content: flex-start; }
+  .zc-foot__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zc-foot__brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 900px) {
+  .zc-nav { display: none; }
+  .zc-logo__sub { display: none; }
+  .zc-topbar__tools { margin-left: auto; }
+  .zc-table__hint { display: block; }
+  .zc-trust { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zc-trust__item:nth-child(3) { border-left: 0; }
+  .zc-trust__item:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .zc-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zc-cta { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  /* 顶栏改为两行：第一行 Logo、第二行语言切换 + 询盘按钮，彻底避免横向溢出 */
+  .zc-topbar__inner { flex-wrap: wrap; row-gap: 10px; }
+  .zc-topbar__tools { width: 100%; margin-left: 0; padding-left: 0; border-left: 0; justify-content: space-between; }
+  .zc-topbar .zc-btn { padding: 10px 16px; font-size: 13.5px; }
+  .zc-products, .zc-resources, .zc-apps, .zc-flow { grid-template-columns: minmax(0, 1fr); }
+  .zc-apps { gap: 1px; }
+  .zc-cap__item { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 14px; }
+  .zc-rows__row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .zc-rows__v { text-align: left; }
+  .zc-foot__grid { grid-template-columns: minmax(0, 1fr); }
+  .zc-cta__actions .zc-btn { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zc-home *, .zc-home *::before, .zc-home *::after { transition-duration: 1ms !important; }
+}
+
+/* ---------------------------------------------------- 中文版排版层（/zh/） */
+/* 结构、令牌、组件全部与英文版共用，只覆盖中文排印所需的三件事：
+   ① 字体栈换成中文优先；② 中文不做大写/宽字距（原 0.12–0.18em 是给拉丁小标用的）；
+   ③ 行高放宽到 1.75，标题行高 1.16（中文字面更大，原 1.06 会挤）。 */
+.zc-home--zh {
+  --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+          "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+}
+.zc-home--zh .zc-sec__label,
+.zc-home--zh .zc-hero__eyebrow,
+.zc-home--zh .zc-foot__col h4,
+.zc-home--zh .zc-rows__k,
+.zc-home--zh .zc-res__tag,
+.zc-home--zh .zc-media__tag { text-transform: none; letter-spacing: 0.06em; }
+.zc-home--zh .zc-hero__stat-label { text-transform: none; letter-spacing: 0.06em; }
+.zc-home--zh .zc-specs li,
+.zc-home--zh .zc-card__spec,
+.zc-home--zh .zc-cta__meta,
+.zc-home--zh .zc-app__idx,
+.zc-home--zh .zc-step__no { letter-spacing: 0.04em; }
+.zc-home--zh .zc-sec__title,
+.zc-home--zh .zc-card__title,
+.zc-home--zh .zc-step__name,
+.zc-home--zh .zc-res__title,
+.zc-home--zh .zc-cta__card h3 { letter-spacing: 0; line-height: 1.45; }
+.zc-home--zh .zc-hero__title { letter-spacing: 0; line-height: 1.16; }
+.zc-home--zh .zc-sec__intro,
+.zc-home--zh .zc-card__text,
+.zc-home--zh .zc-app__note,
+.zc-home--zh .zc-cap__desc,
+.zc-home--zh .zc-step__desc { line-height: 1.75; }
+.zc-home--zh .zc-foot__col a,
+.zc-home--zh .zc-nav a { font-size: 14.5px; }

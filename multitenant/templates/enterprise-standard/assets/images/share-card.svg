@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#edf0e4"/><rect x="64" y="65" width="46" height="46" fill="#173f35"/>
+  <path d="M78 100V81h18m-18 9h13" stroke="#e4ebd4" stroke-width="4" fill="none"/>
+  <text x="64" y="249" font-family="sans-serif" font-size="69" font-weight="600" letter-spacing="-3" fill="#173f35">FIELDWORK.</text>
+  <text x="68" y="314" font-family="sans-serif" font-size="30" fill="#677b53">Material thinking.</text>
+  <text x="68" y="362" font-family="sans-serif" font-size="30" fill="#677b53">Practical possibilities.</text>
+  <text x="68" y="548" font-family="sans-serif" font-size="15" letter-spacing="2" fill="#53684a">ENTERPRISE TEMPLATE / DEMONSTRATION BRAND</text>
+  <path d="m650 328 234-134 230 124-233 136Z" fill="#61794e"/><path d="m650 328 231 126v42L650 370Z" fill="#304e36"/><path d="m881 454 233-136v42L881 496Z" fill="#4c6745"/>
+  <path d="m630 248 234-134 230 124-233 136Z" fill="#f8f5e4"/><path d="m630 248 231 126v37L630 285Z" fill="#c4cdaf"/><path d="m861 374 233-136v37L861 411Z" fill="#d9e1c7"/>
+  <path d="m650 170 234-134 230 124-233 136Z" fill="#9eb585"/><path d="m650 170 231 126v38L650 208Z" fill="#567247"/><path d="m881 296 233-136v38L881 334Z" fill="#789562"/>
+</svg>

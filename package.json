@@ -1,0 +1,11 @@
+{
+  "name": "cms-model-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix multitenant run dev",
+    "dev:platform": "npm --prefix multitenant run dev:platform",
+    "build": "npm --prefix multitenant run build",
+    "typecheck": "npm --prefix multitenant run typecheck",
+    "test": "npm --prefix multitenant run test:editor"
+  }
+}

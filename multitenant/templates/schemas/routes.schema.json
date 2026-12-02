@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "localePrefix": {
+      "type": "string",
+      "const": "always"
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^\\/(?:[a-z]+(?:\\/:slug)?)?$"
+          },
+          "page": {
+            "type": "string",
+            "enum": [
+              "home",
+              "productList",
+              "productDetail",
+              "newsList",
+              "newsDetail",
+              "solutionList",
+              "solutionDetail",
+              "contact",
+              "pageDetail",
+              "notFound"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "enum": [
+              "products",
+              "articles",
+              "solutions",
+              "pages"
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "page"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "localePrefix",
+    "routes"
+  ],
+  "additionalProperties": false
+}
