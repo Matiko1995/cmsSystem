@@ -33,7 +33,7 @@ export const resolveTenant = cache(async (): Promise<Tenant> => {
     const requestedTheme = process.env.CMS_PREVIEW_THEME || 'zhongchen'
     if (!isTheme(requestedTheme)) notFound()
     const local = localThemes[host]
-    if (!local && !(process.env.CMS_ALLOW_PREVIEW_DEPLOY === 'true' && host === process.env.CMS_PREVIEW_HOST)) notFound()
+    if (!local && !(process.env.CMS_ALLOW_PREVIEW_DEPLOY === 'true' && host === process.env.CMS_PREVIEW_HOST) && !previewDeploymentHost(host)) notFound()
     const preview = local || { id: themes[requestedTheme].previewId, name: themes[requestedTheme].name, theme: requestedTheme }
     return { ...preview, schema: `tenant_${preview.id.replaceAll('-', '')}`, host, origin: `${local ? 'http' : 'https'}://${host}` }
   }
