@@ -25,6 +25,12 @@ logs
 .loopx/
 .codex/goals/
 
+# Historical copy and local validation artifacts. The active application is
+# multitenant/; these directories must not be included in future commits.
+260928_cmsModel/
+output/
+.playwright-cli/
+
 # Local env files
 .env
 .env.*
