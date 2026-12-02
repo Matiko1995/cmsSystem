@@ -6,7 +6,7 @@ import { previewMode } from './tenant'
 import { cleanHtml, richTextMediaIds } from './sanitize'
 import seed from './seed/zhongchen.json'
 import canghanSeed from './seed/canghan.json'
-import { isTheme } from './themes'
+import { isTheme, themes } from './themes'
 import { blockMediaIds, variantMediaIds } from './content-media'
 import { lockPublicImages } from './media-references'
 import type { Tenant, Entry, EntryInput, SiteData, ContentKind, Settings, Category, Media, Localized, HomeData } from './types'
@@ -17,7 +17,7 @@ export function entryFromRow(row: Record<string, unknown>): Entry {
 }
 export const getSite = cache(async (tenant: Tenant): Promise<SiteData> => {
   if (!isTheme(tenant.theme)) throw new Error('Unknown tenant theme')
-  if (previewMode()) return structuredClone(tenant.theme === 'canghan' ? canghanSeed : seed) as unknown as SiteData
+  if (previewMode() || (tenant.id === themes[tenant.theme as keyof typeof themes]?.previewId && !process.env.CMS_DATABASE_URL)) return structuredClone(tenant.theme === 'canghan' ? canghanSeed : seed) as unknown as SiteData
   return withTenant(tenant, null, async transaction => {
     const settings = await transaction.execute(sql`select data, home from ${table(tenant, 'site_settings')} where id = 1`)
     if (!settings[0]) throw new Error('Tenant content has not been provisioned')

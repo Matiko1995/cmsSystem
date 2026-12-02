@@ -8,6 +8,10 @@ import type { Tenant } from './types'
 import { isTheme, themes } from './themes'
 
 export function previewMode() { return process.env.CMS_MODE === 'preview' || (!process.env.CMS_MODE && process.env.NODE_ENV === 'development') }
+function previewDeploymentHost(host: string) {
+  const configured = process.env.CMS_PREVIEW_HOST?.toLowerCase()
+  return host === (configured || 'cmssystem-h200.netlify.app')
+}
 export function normalizedHost(raw: string) {
   if (!raw || /[\s/@\\?#,]/.test(raw)) return null
   try { return new URL(`http://${raw}`).host.toLowerCase() } catch { return null }
@@ -16,7 +20,10 @@ export const resolveTenant = cache(async (): Promise<Tenant> => {
   const requestHeaders = await headers()
   const host = normalizedHost(requestHeaders.get('host') || '')
   if (!host) notFound()
-  if (previewMode()) {
+  // Netlify Functions may not expose build-time environment values to the
+  // runtime. Keep the dedicated preview hostname usable without database
+  // secrets, while custom domains remain strictly database-backed.
+  if (previewMode() || (previewDeploymentHost(host) && !process.env.CMS_DATABASE_URL)) {
     const localThemes: Record<string, { id: string; name: string; theme: string; template?: string }> = {
       'localhost:3100': { id: '00000000-0000-4000-8000-000000000001', name: '众晨', theme: 'zhongchen', template: process.env.CMS_ZHONGCHEN_TEMPLATE || 'zhongchen-industrial' },
       '127.0.0.1:3100': { id: '00000000-0000-4000-8000-000000000001', name: '众晨', theme: 'zhongchen', template: process.env.CMS_ZHONGCHEN_TEMPLATE || 'zhongchen-industrial' },
